@@ -41,6 +41,10 @@ const swiperShoes = new Swiper ('.home__swiper', {
             translate: [-100, 0, -500],
             opacity : 0,
         },
+        next:{
+            translate: [100, 0, -500],
+            opacity : 0,
+        },
     },
     pagination : {
         el : '.swiper-pagination',
