@@ -24,6 +24,10 @@ navLink.forEach(
     n => n.addEventListener('click', linkAction)
 )
 
+const linkAction = () => {
+   const navMenu =  document.getElementById("nav-menu")
+}
+
 /*=============== SWIPER SHOE ===============*/
 
 
