@@ -330,4 +330,17 @@ img {
     grid-template-columns: 430px 600px;
     column-gap: 4.5rem ;
   }
+
+  .home__title {
+    margin-bottom: 1.25rem;
+  }
+
+  .home__description {
+    font-size: var(--normal-font-size);
+    margin-bottom: 3rem;
+  }
+
+  .home_shoe{
+    width: 600px;
+  }
 }
