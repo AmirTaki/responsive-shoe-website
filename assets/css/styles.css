@@ -303,4 +303,11 @@ img {
     column-gap: 4rem;
   }
   
+
+  .home__container {
+    height: 100vh;
+    grid-template-columns: repeat(2, 400px);
+    place-items: center;
+    column-gap: 2rem ;
+  }
 }
