@@ -169,6 +169,11 @@ img {
   margin-bottom: 1rem;
 }
 
+.home__description{
+  font-size: var(--small-font-size);
+  margin-bottom: 2rem;
+}
+
 /* Swiper class */
 
 
