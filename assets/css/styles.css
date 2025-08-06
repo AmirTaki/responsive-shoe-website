@@ -227,7 +227,9 @@ img {
   inset: 0;
 }
 /* Swiper class */
-
+.swiper {
+  margin-inline: initial;
+}
 
 /*=============== BREAKPOINTS ===============*/
 /* For small devices */
