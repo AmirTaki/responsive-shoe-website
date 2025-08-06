@@ -310,4 +310,14 @@ img {
     place-items: center;
     column-gap: 2rem ;
   }
+
+  .home__data {
+    text-align: initial;    
+  }
+
+  .home__social {
+    align-content: center;
+    top : 0;
+    bottom: 0;
+  }
 }
