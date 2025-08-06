@@ -230,7 +230,9 @@ img {
 .swiper {
   margin-inline: initial;
 }
-
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: -2rem
+}
 /*=============== BREAKPOINTS ===============*/
 /* For small devices */
 
