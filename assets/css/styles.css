@@ -321,3 +321,13 @@ img {
     bottom: 0;
   }
 }
+
+@media screen and (min-width : 1152px) {
+  .container {
+    margin-inline : auto;
+  }
+  .home__container{
+    grid-template-columns: 430px 600px;
+    column-gap: 4.5rem ;
+  }
+}
