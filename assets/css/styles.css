@@ -159,6 +159,10 @@ img {
   font-family: var(--second-font);
   color: var(--title-color)
 }
+.home__subtitle{
+  font-size: var(--h2-font-size);
+  margin-bottom: .5rem;
+}
 
 /* Swiper class */
 
