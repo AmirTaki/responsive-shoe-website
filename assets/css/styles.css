@@ -153,6 +153,13 @@ img {
   padding-block: 8rem 4rem;
 }
 
+.home__subtitle,
+.home__title, 
+.home__button {
+  font-family: var(--second-font);
+  color: var(--title-color)
+}
+
 /* Swiper class */
 
 
