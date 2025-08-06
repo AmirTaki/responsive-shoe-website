@@ -106,6 +106,19 @@ img {
 }
 /* Navigation for mobile devices */
 
+@media  screen and (max-width: 1023px) {
+  .nav__menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    background-color: var(--body-color);
+    box-shadow: -1px 0 16px hsla(0, 0%, 0%, .1);
+    width: 80%;
+    height: 100%;
+    padding: 6rem 3rem;
+    transition:  right .4s;
+  }
+}
 
 /* Show menu */
 
