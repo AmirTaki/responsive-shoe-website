@@ -19,30 +19,25 @@ if(navClose){
 
 /*=============== REMOVE MENU MOBILE ===============*/
 const navLink = document.querySelectorAll(".nav__link")
-
-navLink.forEach(
-    n => n.addEventListener('click', linkAction)
-)
-
 const linkAction = () => {
    const navMenu =  document.getElementById("nav-menu")
    navMenu.classList.remove('show-menu')
 }
+navLink.forEach(
+    n => n.addEventListener('click', linkAction())
+)
+
+
 
 /*=============== SWIPER SHOE ===============*/
-const swiper = new Swiper ('.swiper', {
-    direction : "vertical", 
+const swiperShoes = new Swiper ('.home__swiper', {
+  
     loop: true,
-    
+    spaceBetween : 32, 
+    grabCursor : true,
     pagination : {
         el : '.swiper-pagination',
-    },
-    navigation : {
-        nextEl: ".swiper-button-next", 
-        prevEl: '.swiper-button-prev',
-    },
-    scrollbar: {
-        el : '.swiper-scrollbar',
+        clickable: true,
     }
 })
 
