@@ -343,4 +343,17 @@ img {
   .home_shoe{
     width: 600px;
   }
+
+  .home__circle {
+    width: 500px;
+    height: 500px;
+  }
+
+}
+
+@media screen and (min-width : 1248px) {
+  .home__social {
+    right: -3rem;
+    row-gap: 2rem;
+  }
 }
