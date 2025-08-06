@@ -261,6 +261,13 @@ img {
   .container {
     margin-inline: 1rem;
   }
+  .home__title {
+    font-size: 2rem;
+  }
+  .home__circle {
+    width: 220px;
+    height: 220px;
+  }
 }
 
 
