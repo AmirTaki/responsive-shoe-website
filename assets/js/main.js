@@ -24,7 +24,7 @@ const linkAction = () => {
    navMenu.classList.remove('show-menu')
 }
 navLink.forEach(
-    n => n.addEventListener('click', linkAction())
+    n => n.addEventListener('click', linkAction)
 )
 
 
@@ -55,7 +55,7 @@ const swiperShoes = new Swiper ('.home__swiper', {
 /*=============== SHADOW HEADER ===============*/
 const shadowHeader = () => {
     const header = document.getElementById("header")
-    this.screenY >= 50 ? header.classList.add('shadow-header') : header.classList.remove('shadow-header')
-}           
+    this.scrollY >= 50 ? header.classList.add('shadow-header') : header.classList.remove('shadow-header')
+}          
 
-window.addEventListener("scroll",shadowHeader )
+window.addEventListener("scroll",shadowHeader)
