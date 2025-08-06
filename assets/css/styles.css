@@ -206,6 +206,11 @@ img {
 .home__social-link:hover {
   transform: translateY(-.25rem);
 }
+
+.home__images{
+  display: grid;
+  position: relative;
+}
 /* Swiper class */
 
 
