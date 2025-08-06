@@ -188,6 +188,15 @@ img {
 .home__button:hover {
   box-shadow:  0 8px 32px hsla(0, 0%, 0%, .15);
 }
+
+.home__social{
+  position: absolute;
+  top:10rem;
+  right: 0;
+  display: grid;
+  row-gap: 1rem;  
+
+}
 /* Swiper class */
 
 
