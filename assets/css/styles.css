@@ -146,7 +146,12 @@ img {
 
 
 /*=============== HOME ===============*/
-
+.home__container{
+  position: relative;
+  display: grid;
+  row-gap: 2rem;
+  padding-block: 8rem 4rem;
+}
 
 /* Swiper class */
 
