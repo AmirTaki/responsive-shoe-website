@@ -184,6 +184,10 @@ img {
   font-weight: var(--font-bold);
   transition: box-shadow .4s;
 }
+
+.home__button:hover {
+  box-shadow:  0 8px 32px hsla(0, 0%, 0%, .15);
+}
 /* Swiper class */
 
 
