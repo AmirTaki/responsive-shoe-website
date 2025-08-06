@@ -272,6 +272,10 @@ img {
 
 
 /* For medium devices */
-
+@media screen and (min-width : 576px) {
+  .nav__menu {
+    width: 60%
+  }
+}
 
 /* For large devices */
