@@ -210,6 +210,12 @@ img {
 .home__images{
   display: grid;
   position: relative;
+  background-color: gray;
+}
+
+.home__shoe {
+  width: 300px;
+  margin-inline: auto ;
 }
 /* Swiper class */
 
