@@ -290,5 +290,9 @@ img {
   .nav {
     height: calc(var(--header-height) + 2rem);
   }
+  .nav__toggle,
+  .nav__close{
+      display: none;
+  }
   
 }
