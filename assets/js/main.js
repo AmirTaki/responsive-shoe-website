@@ -53,3 +53,9 @@ const swiperShoes = new Swiper ('.home__swiper', {
 })
 
 /*=============== SHADOW HEADER ===============*/
+const scrollHeader = () => {
+    const header = document.getElementById("header")
+    this.screenY >= 50 ? header.classList.add('scroll-header') : header.classList.remove('scroll-header')
+}           
+
+window.addEventListener("scroll",scrollHeader )
