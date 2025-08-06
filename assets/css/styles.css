@@ -210,7 +210,6 @@ img {
 .home__images{
   display: grid;
   position: relative;
-  background-color: gray;
 }
 
 .home__shoe {
