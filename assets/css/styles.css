@@ -203,7 +203,9 @@ img {
   color: var(--title-color);
   transition: transform .4s;
 }
-
+.home__social-link:hover {
+  transform: translateY(-.25rem);
+}
 /* Swiper class */
 
 
