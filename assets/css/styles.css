@@ -280,7 +280,9 @@ img {
     grid-template-columns: 350px;
     justify-content: center;
   }
-  
+  .home-data {
+    text-align: center;
+  } 
 }
 
 /* For large devices */
