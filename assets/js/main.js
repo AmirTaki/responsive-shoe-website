@@ -30,6 +30,9 @@ const linkAction = () => {
 }
 
 /*=============== SWIPER SHOE ===============*/
-
+const swiper = new Swiper ('.swiper', {
+    direction : "vertical", 
+    loop: true,
+})
 
 /*=============== SHADOW HEADER ===============*/
